@@ -1,0 +1,68 @@
+
+### Each water type has 4 parameters: 1) `heatIndex`, 2) `isRadioactive`, 3) `isDirty`, 4) `isSalty`
+
+---
+
+## 1) `heatIndex` - temperature index.
+
+For normal temperature water (`RADIOACTIVE`, `DIRTY`, `SALTY`, `CLEAN`) it is 0
+
+For all 4 `COLD` (`RADIOACTIVE_COLD`, `DIRTY_COLD`, `SALTY_COLD`, `CLEAN_COLD`) it is -1
+
+For `RADIOACTIVE_FROSTY` and `FROSTY` it is -2
+
+For all 4 `WARM` (`RADIOACTIVE_WARM`, `DIRTY_WARM`, `SALTY_WARM`, `CLEAN_WARM`) it is 1
+
+For `RADIOACTIVE_HOT` and `HOT` it is 2
+
+`heatIndex` is used in generating recipes related to temperature changes
+
+When you heat water, this index increases by 1, and when you cool it, it decreases by 1
+
+As an example, let's take the water type `CLEAN`, it has a `heatIndex` of 0 , if we put the water type `CLEAN` in the furnace, the resulting water will be water with `heatIndex` 0+1=1
+
+Since `CLEAN` doesn't have additional traits, we will skip them
+
+Then the system finds water in accordance with the new parameters, that is, with `heatIndex` 1 and without additional parameters
+
+This type of water is `CLEAN_WARM`.
+
+Therefore, when heating, `CLEAN` -> `CLEAN_WARM`
+
+---
+
+## 2) `isRadioactive` - indicates that the water is radioactive
+
+The strongest trait, applies to absolutely all types of water, cannot be removed
+
+If you drink water with this trait, you will get a little radiation (if Hbm's NTM is installed)
+
+Only found in NTM crater biomes
+
+---
+
+## 3) `isDirty` - indicates that the water is dirty
+
+Applies to all types of water except `FROSTY` and `HOT`, can be removed
+
+For removal by heat, the original water must have `heatIndex` >= 0, otherwise it will remain dirty (e.g. `DIRTY_COLD`, when heated gives `DIRTY`)
+
+For removal by cold, the original water must have `heatIndex` < 0, otherwise it will remain dirty
+
+---
+
+
+## 4) `isSalty` - indicates that the water is salty
+
+Exactly the same as `isDirty`:
+
+Applies to all types of water except `FROSTY` and `HOT`, can be removed
+
+To remove with heat, the original water must have `heatIndex` >= 0, otherwise it will remain salty (e.g. `SALTY_COLD`, when heated gives `SALTY`)
+
+To remove with cold, the original water must have `heatIndex` < 0, otherwise it will remain salty
+
+---
+
+
+</details>
