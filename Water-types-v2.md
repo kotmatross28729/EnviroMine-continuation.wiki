@@ -1,5 +1,8 @@
+# This is an feature in the upcoming 1.3.148 version 
 
-### Each water type has 4 parameters: 1) `heatIndex`, 2) `isRadioactive`, 3) `isDirty`, 4) `isSalty`
+---
+
+### Each water type has 4 traits : 1) `heatIndex`, 2) `isRadioactive`, 3) `isDirty`, 4) `isSalty`
 
 ---
 
@@ -64,5 +67,22 @@ To remove with cold, the original water must have `heatIndex` < 0, otherwise it 
 
 ---
 
+# Changing traits
 
-</details>
+### Crafting Table / Furnace
+
+
+![2025-03-09_12 50 24](https://github.com/user-attachments/assets/b6ae6497-949d-45c9-8eb3-d728ebabdf5d)
+![2025-03-09_12 50 29](https://github.com/user-attachments/assets/c0bad2bf-9af4-4688-acda-62509e95ebbc)
+![2025-03-09_12 50 32](https://github.com/user-attachments/assets/610cf080-901a-438b-8ab7-90bf821c0551)
+![2025-03-09_12 50 57](https://github.com/user-attachments/assets/a1f74f18-fff0-48ca-b356-06174c2a2167)
+
+---
+
+### Cauldron
+
+*A more profitable option because it allows you to change 3 bottles at a time*
+
+
+https://github.com/user-attachments/assets/aa648bbd-4c87-47fb-b439-d362f041da39
+
