@@ -36,11 +36,13 @@ Therefore, when heating, `CLEAN` -> `CLEAN_WARM`
 
 ## 2) `isRadioactive` - indicates that the water is radioactive
 
-The strongest trait, applies to absolutely all types of water, cannot be removed
+The strongest trait, applies to absolutely all types of water, cannot be removed*
 
 If you drink water with this trait, you will get a little radiation (if Hbm's NTM is installed)
 
 Only found in NTM crater biomes
+
+"*" - Can be cleaned in Radiolysis Chamber (Radioisotope Thermoelectric Generator and Radiolysis Chamber), [100mb radioactive water -> 100mb water]
 
 ---
 
