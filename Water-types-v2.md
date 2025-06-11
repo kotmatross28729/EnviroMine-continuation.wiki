@@ -1,7 +1,3 @@
-# This is an feature in the upcoming 1.3.148 version 
-
----
-
 ### Each water type has 4 traits : 1) `heatIndex`, 2) `isRadioactive`, 3) `isDirty`, 4) `isSalty`
 
 ---
